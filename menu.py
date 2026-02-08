@@ -80,7 +80,7 @@ if logado == True:
                             """)
                     deposito = int(input("Digite o Valor que deseja depositar: "))
                     
-                    if deposito < 0:
+                    if deposito <= 0:
                         print("Erro!")
                     
                     else:
@@ -109,7 +109,7 @@ if logado == True:
                          """)
                     saque = int(input("DIGITE O VALOR QUE DESEJA SACAR: "))
 
-                    if saque < 0:
+                    if saque <= 0:
                         print("Erro!")
                     
                     elif saque > saldo:
